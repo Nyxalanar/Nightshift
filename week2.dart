@@ -1,0 +1,132 @@
+import '../models.dart';
+
+const ep08 = Episode("ep08", "Night 8: Jollof Wars", "j1", {
+  "j1": StoryNode(Who.narrator, "Night eight. Country night, and the lines are lit before the show has even started.", next: "j2"),
+  "j2": StoryNode(Who.mimi, "Fun fact nobody asked for: line 3 is calling from Accra.", next: "j3"),
+  "j3": StoryNode(Who.caller, "Good evening, Dare FM. My name is Kwame. Black Stars country. I called to say one thing: Ghana jollof is better.", next: "j4"),
+  "j4": StoryNode(Who.chidi, "I beg your pardon?", next: "j5"),
+  "j5": StoryNode(Who.mimi, "Chidi. Breathe.", next: "j6"),
+  "j6": StoryNode(Who.chidi, "No. Nigerian jollof is the only jollof. I will say it live. I will say it in Hausa. I will say it in Igbo.", next: "j7"),
+  "j7": StoryNode(Who.narrator, "Your phone fills with messages. Half say Chidi, half say Kwame. A hashtag is already moving.", next: "j8"),
+  "j8": StoryNode(Who.narrator, "The whole city is waiting for the host to pick a side.", choices: [
+        Choice("Side with Chidi, loudly.", "j_chidi", effects: {Who.chidi: 2, Who.mimi: -1}),
+        Choice("Side with Kwame, just to see Chidi's face.", "j_kwame", effects: {Who.mimi: 1, Who.chidi: -1}),
+        Choice("Call a live cook-off between the two of them.", "j_cook", effects: {Who.sani: 1, Who.mimi: 1}),
+      ]),
+  "j_chidi": StoryNode(Who.zee, "Nigerian jollof, Kwame. I am sorry. It is a matter of national security.", next: "j9"),
+  "j_kwame": StoryNode(Who.zee, "Kwame, you have made a compelling case. Chidi, please sit down.", next: "j_kwame2"),
+  "j_kwame2": StoryNode(Who.chidi, "Betrayal! In my own studio!", next: "j9"),
+  "j_cook": StoryNode(Who.zee, "Kwame, send me your recipe. Chidi, send yours. We settle this live next week.", next: "j9"),
+  "j9": StoryNode(Who.caller, "Deal! And one more thing. My grandfather learned English from a radio like yours. Thank you for staying on the air.", next: "j10"),
+  "j10": StoryNode(Who.mimi, "Trend update: the jollof war is number three in Nigeria. We did that.", next: "j11"),
+  "j11": StoryNode(Who.sani, "It is not hard to trend when rice is involved.", next: "j12"),
+  "j12": StoryNode(Who.narrator, "For one night, nobody mentions the sale. The studio feels like it could last forever.", next: null),
+});
+
+const ep09 = Episode("ep09", "Night 9: Royal Flush", "k1", {
+  "k1": StoryNode(Who.narrator, "Night nine. Mimi's emoji quiz went viral overnight, and the phone has not stopped since sunset.", next: "k2"),
+  "k2": StoryNode(Who.mimi, "Tonight's word is a crown, and I feel like I am wearing one. Listeners are up eleven times. Eleven.", next: "k3"),
+  "k3": StoryNode(Who.chidi, "I did not know numbers could do that. I did not know YOU could do that.", next: "k4"),
+  "k4": StoryNode(Who.narrator, "The studio phone rings, and it is not a listener. It is the station owner.", next: "k5"),
+  "k5": StoryNode(Who.caller, "Hajiya Binta here. I have been watching the numbers. Who is behind this quiz?", next: "k6"),
+  "k6": StoryNode(Who.narrator, "Mimi is pretending not to listen.", choices: [
+        Choice("Give Mimi full credit.", "k_mimi", effects: {Who.mimi: 2}, remembered: Who.mimi),
+        Choice("Say it was a team effort.", "k_team", effects: {Who.chidi: 1, Who.sani: 1}),
+        Choice("Take the credit. You are the host, after all.", "k_me", effects: {Who.mimi: -2}, remembered: Who.mimi),
+      ]),
+  "k_mimi": StoryNode(Who.zee, "It is Mimi's quiz, Hajiya. All of it.", next: "k_mimi2"),
+  "k_mimi2": StoryNode(Who.caller, "Then Mimi is the first person in a month who has given me good news.", next: "k7"),
+  "k_team": StoryNode(Who.zee, "A team effort, Hajiya. We are all in this together.", next: "k7"),
+  "k_me": StoryNode(Who.zee, "I built the format, Hajiya. We are very pleased.", next: "k_me2"),
+  "k_me2": StoryNode(Who.mimi, "Right.", next: "k7"),
+  "k7": StoryNode(Who.caller, "A buyer is circling this station, and numbers like these are the only language buyers speak. Keep it up for thirty nights and I may be able to say no.", next: "k8"),
+  "k8": StoryNode(Who.narrator, "She hangs up. Everyone in the studio is thinking the same thing: thirty nights.", next: "k9"),
+  "k9": StoryNode(Who.sani, "Do not count on a stranger's mercy. Count on the tower.", next: null),
+});
+
+const ep10 = Episode("ep10", "Night 10: Dream Layers", "d1", {
+  "d1": StoryNode(Who.narrator, "Night ten. Storm clouds over Kano, and a power cut leaves the studio lit by one tired bulb.", next: "d2"),
+  "d2": StoryNode(Who.mimi, "Movie night. Somebody asked for a film about dreams inside dreams.", next: "d3"),
+  "d3": StoryNode(Who.sani, "I know a story like that. Except the dream was real, and I was the one who woke up.", next: "d4"),
+  "d4": StoryNode(Who.narrator, "Sani never tells stories. Everyone leans in.", next: "d5"),
+  "d5": StoryNode(Who.sani, "Three years ago, on a night like this, the station went off air for thirty days. A boy I trusted was on the microphone.", next: "d6"),
+  "d6": StoryNode(Who.sani, "He read a notice that was not true. A false alert. Half the city panicked, and the regulator shut us down until someone paid.", next: "d7"),
+  "d7": StoryNode(Who.sani, "That someone was me. I sold my land, my truck, nearly my house.", next: "d8"),
+  "d8": StoryNode(Who.narrator, "The bulb flickers. Nobody moves.", choices: [
+        Choice("Ask who the boy was.", "d_ask", effects: {Who.sani: -1}, remembered: Who.sani),
+        Choice("Say nothing. Stay with him in the silence.", "d_sit", effects: {Who.sani: 2}, remembered: Who.sani),
+        Choice("Say you do not blame the boy.", "d_forgive", effects: {Who.sani: 1}),
+      ]),
+  "d_ask": StoryNode(Who.sani, "A boy. That is all you need to know.", next: "d9"),
+  "d_sit": StoryNode(Who.narrator, "You sit with him. The storm does the talking for a while.", next: "d9"),
+  "d_forgive": StoryNode(Who.sani, "You have not met him, child.", next: "d9"),
+  "d9": StoryNode(Who.mimi, "That is the saddest movie I have ever heard.", next: "d10"),
+  "d10": StoryNode(Who.sani, "It is not a movie. In a dream, you wake up. This one I am still inside.", next: "d11"),
+  "d11": StoryNode(Who.narrator, "Outside, the storm passes. The bulb stops flickering, as if it had been listening.", next: null),
+});
+
+const ep11 = Episode("ep11", "Night 11: Step Over", "s1", {
+  "s1": StoryNode(Who.narrator, "Night eleven. Football night, and Chidi has rehearsed a speech in the mirror for two days.", next: "s2"),
+  "s2": StoryNode(Who.chidi, "I promised I would tell you everything. I would like to do it live, before I lose my nerve.", next: "s3"),
+  "s3": StoryNode(Who.mimi, "On air? Chidi, no.", next: "s4"),
+  "s4": StoryNode(Who.chidi, "Jay-Jay Okocha could dribble past anyone. I dribbled past my own problems for two years. Tonight I stop.", next: "s5"),
+  "s5": StoryNode(Who.chidi, "I bet on matches. I told myself each time was the last. I owe a man named Bashir more money than I earn in a year.", next: "s6"),
+  "s6": StoryNode(Who.narrator, "The studio is silent. Somewhere in Kano, a listener is hearing a grown man cry on the radio.", next: "s7"),
+  "s7": StoryNode(Who.narrator, "Chidi is looking at his hands.", choices: [
+        Choice("Tell him you will stand with him.", "s_stand", effects: {Who.chidi: 2}, remembered: Who.chidi),
+        Choice("Suggest he gets proper help.", "s_help", effects: {Who.chidi: 1, Who.sani: 1}),
+        Choice("Say nothing. Let him finish.", "s_quiet", effects: {Who.chidi: 1}),
+      ]),
+  "s_stand": StoryNode(Who.zee, "You are not alone in this, Chidi. Not on my mic.", next: "s8"),
+  "s_help": StoryNode(Who.zee, "There are people who help with this, Chidi. Let us find them with you.", next: "s8"),
+  "s_quiet": StoryNode(Who.narrator, "You stay on the microphone just long enough for him to breathe.", next: "s8"),
+  "s8": StoryNode(Who.caller, "Chidi. It is Bashir. I heard the show.", next: "s9"),
+  "s9": StoryNode(Who.chidi, "I will pay you. Every naira.", next: "s10"),
+  "s10": StoryNode(Who.caller, "You will not pay me. Three weeks ago I sold your debt to a company. Someone else owns it now.", next: "s11"),
+  "s11": StoryNode(Who.mimi, "Someone bought Chidi's debt?", next: "s12"),
+  "s12": StoryNode(Who.narrator, "Whoever bought that debt did not want money. They wanted a way into this station.", next: null),
+});
+
+const ep12 = Episode("ep12", "Night 12: Carnival", "b1", {
+  "b1": StoryNode(Who.narrator, "Night twelve. Country night, and Dare FM is doing something it has never done: a charity broadcast, co-hosted with the rival down the dial.", next: "b2"),
+  "b2": StoryNode(Who.falcon, "I brought snacks. I did not bring an apology. Do not expect one.", next: "b3"),
+  "b3": StoryNode(Who.mimi, "He brought snacks. He is practically a saint.", next: "b4"),
+  "b4": StoryNode(Who.caller, "Good evening. Thiago, calling from Brazil. My grandmother was born in Kano. I only wanted to hear how the city sounds.", next: "b5"),
+  "b5": StoryNode(Who.narrator, "The line stays open for a minute. All you can hear is a man listening.", next: "b6"),
+  "b6": StoryNode(Who.falcon, "Did you see that? A man in Brazil cried because of a radio from my city.", next: "b7"),
+  "b7": StoryNode(Who.falcon, "Eleven years on the air, and I never thought it mattered. The sale took my morning slot, and I am more scared than I let you hear.", next: "b8"),
+  "b8": StoryNode(Who.narrator, "You have a recorder in your bag, and a secret. He has just given you one of his.", choices: [
+        Choice("Tell Falcon about the recorder.", "b_tell", effects: {Who.falcon: 2}, remembered: Who.falcon),
+        Choice("Keep your secret, but thank him.", "b_keep", effects: {Who.falcon: 1}),
+        Choice("Say nothing at all.", "b_none", effects: {Who.falcon: -1}),
+      ]),
+  "b_tell": StoryNode(Who.zee, "I have a recorder running in my bag. I started it before I knew any of you.", next: "b_tell2"),
+  "b_tell2": StoryNode(Who.falcon, "Then we are both liars. Good. I was worried I was the only one.", next: "b9"),
+  "b_keep": StoryNode(Who.zee, "Thank you for telling me, Falcon. It stays in this room.", next: "b9"),
+  "b_none": StoryNode(Who.narrator, "The moment passes, and Falcon notices it pass.", next: "b9"),
+  "b9": StoryNode(Who.narrator, "The charity total climbs all night. Thirty thousand naira. Then fifty. Then more than anyone expected.", next: "b10"),
+  "b10": StoryNode(Who.falcon, "Do not tell anyone I enjoyed this.", next: null),
+});
+
+const ep13 = Episode("ep13", "Night 13: Roar", "l1", {
+  "l1": StoryNode(Who.narrator, "Night thirteen. Last night Zee did something clever and something stupid. Today she finds out which one counts.", next: "l2"),
+  "l2": StoryNode(Who.mimi, "Unlucky number. I looked it up. Do not panic.", next: "l3"),
+  "l3": StoryNode(Who.sani, "There is a man at the door. He is wearing an expensive shirt and an angry face.", next: "l4"),
+  "l4": StoryNode(Who.caller, "I am Musa. I sell cloth near the old market. Last week your show laughed at me on air, a prank call. Now my customers laugh at me too.", next: "l5"),
+  "l5": StoryNode(Who.narrator, "A prank caller made a joke about his shop, and you let it run. You thought it was harmless.", next: "l6"),
+  "l6": StoryNode(Who.chidi, "He says he will take the station to court.", next: "l7"),
+  "l7": StoryNode(Who.narrator, "A lion looks small until it turns around.", choices: [
+        Choice("Apologise on air, in full.", "l_apol", effects: {Who.sani: 2}, remembered: Who.sani),
+        Choice("Say the caller is to blame, not you.", "l_blame", effects: {Who.sani: -1, Who.chidi: 1}),
+        Choice("Ask Sani to talk to him, man to man.", "l_sani", effects: {Who.sani: 1, Who.mimi: 1}),
+      ]),
+  "l_apol": StoryNode(Who.zee, "Alhaji Musa, I let a joke run that I should have stopped. I am sorry. The mistake is mine.", next: "l8"),
+  "l_blame": StoryNode(Who.zee, "A caller said it, not us. I do not control who calls.", next: "l_blame2"),
+  "l_blame2": StoryNode(Who.caller, "You control who you let on the air, madam.", next: "l8"),
+  "l_sani": StoryNode(Who.zee, "Mallam, could you talk to him?", next: "l_sani2"),
+  "l_sani2": StoryNode(Who.sani, "Come, Alhaji. Tea first. Law later.", next: "l8"),
+  "l8": StoryNode(Who.caller, "The damage is done. But an apology, or a cup of tea, is a start. I will think about the court.", next: "l9"),
+  "l9": StoryNode(Who.narrator, "He leaves. The studio breathes again, but nobody is quite relaxed.", next: "l10"),
+  "l10": StoryNode(Who.sani, "Remember this feeling, child. A microphone is a lion. It either serves you or it eats you.", next: "l11"),
+  "l11": StoryNode(Who.narrator, "Across the room, someone is quietly checking job listings on a phone. You pretend not to see.", next: null),
+});

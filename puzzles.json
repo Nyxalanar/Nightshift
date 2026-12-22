@@ -1,0 +1,442 @@
+{
+  "Emojis": [
+    {
+      "clue": "🔥",
+      "answer": "FLAME"
+    },
+    {
+      "clue": "🌧️",
+      "answer": "RAIN"
+    },
+    {
+      "clue": "👑",
+      "answer": "CROWN"
+    },
+    {
+      "clue": "🦁",
+      "answer": "LION"
+    },
+    {
+      "clue": "🌙",
+      "answer": "MOON"
+    },
+    {
+      "clue": "⭐",
+      "answer": "STAR"
+    },
+    {
+      "clue": "🍕",
+      "answer": "PIZZA"
+    },
+    {
+      "clue": "🐍",
+      "answer": "SNAKE"
+    },
+    {
+      "clue": "🏠",
+      "answer": "HOUSE"
+    },
+    {
+      "clue": "🌹",
+      "answer": "ROSE"
+    },
+    {
+      "clue": "⏰",
+      "answer": "CLOCK"
+    },
+    {
+      "clue": "📱",
+      "answer": "PHONE"
+    },
+    {
+      "clue": "📷",
+      "answer": "CAMERA"
+    },
+    {
+      "clue": "🎸",
+      "answer": "GUITAR"
+    },
+    {
+      "clue": "🪐",
+      "answer": "PLANET"
+    },
+    {
+      "clue": "🚀",
+      "answer": "ROCKET"
+    },
+    {
+      "clue": "🐯",
+      "answer": "TIGER"
+    },
+    {
+      "clue": "🍞",
+      "answer": "BREAD"
+    },
+    {
+      "clue": "🦈",
+      "answer": "SHARK"
+    },
+    {
+      "clue": "🏖️",
+      "answer": "BEACH"
+    },
+    {
+      "clue": "❤️",
+      "answer": "HEART"
+    },
+    {
+      "clue": "🚆",
+      "answer": "TRAIN"
+    },
+    {
+      "clue": "🌉",
+      "answer": "BRIDGE"
+    },
+    {
+      "clue": "🐒",
+      "answer": "MONKEY"
+    },
+    {
+      "clue": "🍋",
+      "answer": "LEMON"
+    },
+    {
+      "clue": "😇",
+      "answer": "ANGEL"
+    },
+    {
+      "clue": "🪄",
+      "answer": "MAGIC"
+    }
+  ],
+  "Movies": [
+    {
+      "clue": "🚢🧊💔",
+      "answer": "TITANIC"
+    },
+    {
+      "clue": "🦈🌊😱",
+      "answer": "JAWS"
+    },
+    {
+      "clue": "💤🌀🏙️",
+      "answer": "INCEPTION"
+    },
+    {
+      "clue": "🔵👽🌳",
+      "answer": "AVATAR"
+    },
+    {
+      "clue": "❄️👸⛄",
+      "answer": "FROZEN"
+    },
+    {
+      "clue": "👹🫏🏰",
+      "answer": "SHREK"
+    },
+    {
+      "clue": "💀🎸🌼",
+      "answer": "COCO"
+    },
+    {
+      "clue": "🃏😂🪜",
+      "answer": "JOKER"
+    },
+    {
+      "clue": "🥊🏆🪜",
+      "answer": "ROCKY"
+    },
+    {
+      "clue": "🚗🏁⚡",
+      "answer": "CARS"
+    },
+    {
+      "clue": "💊🕶️💻",
+      "answer": "MATRIX"
+    },
+    {
+      "clue": "🎲🦏🌴",
+      "answer": "JUMANJI"
+    },
+    {
+      "clue": "🧞🪔🐒",
+      "answer": "ALADDIN"
+    },
+    {
+      "clue": "🦌🌲❄️",
+      "answer": "BAMBI"
+    },
+    {
+      "clue": "🕺💃🚗",
+      "answer": "GREASE"
+    },
+    {
+      "clue": "🐉⚔️🌸",
+      "answer": "MULAN"
+    },
+    {
+      "clue": "🌊🐓🌺",
+      "answer": "MOANA"
+    },
+    {
+      "clue": "👻🏺💞",
+      "answer": "GHOST"
+    },
+    {
+      "clue": "👽🚀🩸",
+      "answer": "ALIEN"
+    },
+    {
+      "clue": "🏹🐻🏴",
+      "answer": "BRAVE"
+    },
+    {
+      "clue": "🤖🌱🗑️",
+      "answer": "WALLE"
+    },
+    {
+      "clue": "🐘🎪🪶",
+      "answer": "DUMBO"
+    },
+    {
+      "clue": "🪝🏴‍☠️🧚",
+      "answer": "HOOK"
+    },
+    {
+      "clue": "🚌💣📉",
+      "answer": "SPEED"
+    },
+    {
+      "clue": "👻🔪📞",
+      "answer": "SCREAM"
+    },
+    {
+      "clue": "🏠🦋🕯️",
+      "answer": "ENCANTO"
+    },
+    {
+      "clue": "👸💇🏰",
+      "answer": "TANGLED"
+    }
+  ],
+  "Footballers": [
+    {
+      "clue": "Egyptian king of Anfield ⚽",
+      "answer": "SALAH"
+    },
+    {
+      "clue": "Napoli striker, Super Eagles ⚽",
+      "answer": "OSIMHEN"
+    },
+    {
+      "clue": "Jay-Jay, the Super Eagles magician ⚽",
+      "answer": "OKOCHA"
+    },
+    {
+      "clue": "Argentine World Cup winner ⚽",
+      "answer": "MESSI"
+    },
+    {
+      "clue": "Portuguese, five Ballon d'Ors ⚽",
+      "answer": "RONALDO"
+    },
+    {
+      "clue": "Brazil's king, three World Cups ⚽",
+      "answer": "PELE"
+    },
+    {
+      "clue": "Argentine of the Hand of God goal ⚽",
+      "answer": "MARADONA"
+    },
+    {
+      "clue": "Nigerian Olympic gold winner and Arsenal Invincible ⚽",
+      "answer": "KANU"
+    },
+    {
+      "clue": "Scored Nigeria's first ever World Cup goal ⚽",
+      "answer": "YEKINI"
+    },
+    {
+      "clue": "French striker, World Cup final hat-trick ⚽",
+      "answer": "MBAPPE"
+    },
+    {
+      "clue": "Norwegian striker, son of a former Premier League player ⚽",
+      "answer": "HAALAND"
+    },
+    {
+      "clue": "French maestro, headbutt in the 2006 final ⚽",
+      "answer": "ZIDANE"
+    },
+    {
+      "clue": "Ivorian striker, Chelsea's 2012 Champions League hero ⚽",
+      "answer": "DROGBA"
+    },
+    {
+      "clue": "Cameroonian, four-time African Player of the Year ⚽",
+      "answer": "ETOO"
+    },
+    {
+      "clue": "Arsenal's all-time record scorer, French ⚽",
+      "answer": "HENRY"
+    },
+    {
+      "clue": "English free-kick specialist, Real Madrid and LA Galaxy ⚽",
+      "answer": "BECKHAM"
+    },
+    {
+      "clue": "Manchester United's all-time record scorer, English ⚽",
+      "answer": "ROONEY"
+    },
+    {
+      "clue": "Brazilian, joined PSG in a world-record 2017 transfer ⚽",
+      "answer": "NEYMAR"
+    },
+    {
+      "clue": "Croatian midfielder, 2018 Ballon d'Or winner ⚽",
+      "answer": "MODRIC"
+    },
+    {
+      "clue": "Nigerian midfielder, Chelsea's 2012 Champions League winner ⚽",
+      "answer": "MIKEL"
+    },
+    {
+      "clue": "Nigerian striker who scored at USA 94 and played for Everton ⚽",
+      "answer": "AMOKACHI"
+    },
+    {
+      "clue": "Nigeria's 2024 African Footballer of the Year ⚽",
+      "answer": "LOOKMAN"
+    },
+    {
+      "clue": "Leicester City's 2016 title-winning striker ⚽",
+      "answer": "VARDY"
+    },
+    {
+      "clue": "England's all-time leading scorer ⚽",
+      "answer": "KANE"
+    },
+    {
+      "clue": "Senegalese winger, AFCON 2021 winner ⚽",
+      "answer": "MANE"
+    },
+    {
+      "clue": "Italian playmaker nicknamed the Architect ⚽",
+      "answer": "PIRLO"
+    },
+    {
+      "clue": "Barcelona midfielder who ran the tiki-taka era ⚽",
+      "answer": "XAVI"
+    }
+  ],
+  "Countries": [
+    {
+      "clue": "🇳🇬 Giant of Africa",
+      "answer": "NIGERIA"
+    },
+    {
+      "clue": "🇬🇭 Land of the Black Stars",
+      "answer": "GHANA"
+    },
+    {
+      "clue": "🇧🇷 Samba and five stars",
+      "answer": "BRAZIL"
+    },
+    {
+      "clue": "🇯🇵 Land of the Rising Sun",
+      "answer": "JAPAN"
+    },
+    {
+      "clue": "🇰🇪 Home of the Maasai Mara",
+      "answer": "KENYA"
+    },
+    {
+      "clue": "🇪🇬 Land of the pyramids",
+      "answer": "EGYPT"
+    },
+    {
+      "clue": "🇫🇷 City of the Eiffel Tower",
+      "answer": "FRANCE"
+    },
+    {
+      "clue": "🇨🇦 Maple leaf nation",
+      "answer": "CANADA"
+    },
+    {
+      "clue": "🇲🇽 Tacos and mariachi",
+      "answer": "MEXICO"
+    },
+    {
+      "clue": "🇮🇹 The boot-shaped peninsula",
+      "answer": "ITALY"
+    },
+    {
+      "clue": "🇪🇸 Birthplace of flamenco",
+      "answer": "SPAIN"
+    },
+    {
+      "clue": "🇨🇳 The Great Wall",
+      "answer": "CHINA"
+    },
+    {
+      "clue": "🇵🇹 Home of the pastel de nata",
+      "answer": "PORTUGAL"
+    },
+    {
+      "clue": "🇩🇪 Land of the Brandenburg Gate",
+      "answer": "GERMANY"
+    },
+    {
+      "clue": "🇮🇳 Home of the Taj Mahal",
+      "answer": "INDIA"
+    },
+    {
+      "clue": "🇵🇪 Machu Picchu is here",
+      "answer": "PERU"
+    },
+    {
+      "clue": "🇨🇺 Havana and classic cars",
+      "answer": "CUBA"
+    },
+    {
+      "clue": "🇳🇪 Sahel nation, Niamey is its capital",
+      "answer": "NIGER"
+    },
+    {
+      "clue": "🇹🇬 Lomé is its capital",
+      "answer": "TOGO"
+    },
+    {
+      "clue": "🇸🇳 Dakar is its capital",
+      "answer": "SENEGAL"
+    },
+    {
+      "clue": "🇲🇦 Marrakech and Casablanca",
+      "answer": "MOROCCO"
+    },
+    {
+      "clue": "🇩🇿 Africa's largest country by area",
+      "answer": "ALGERIA"
+    },
+    {
+      "clue": "🇬🇷 Birthplace of the Olympics",
+      "answer": "GREECE"
+    },
+    {
+      "clue": "🇹🇷 Istanbul spans two continents",
+      "answer": "TURKEY"
+    },
+    {
+      "clue": "🇳🇴 Land of the fjords",
+      "answer": "NORWAY"
+    },
+    {
+      "clue": "🇶🇦 Hosted the 2022 World Cup",
+      "answer": "QATAR"
+    },
+    {
+      "clue": "🇸🇪 Home of IKEA",
+      "answer": "SWEDEN"
+    }
+  ]
+}
